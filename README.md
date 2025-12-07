@@ -29,7 +29,7 @@ By the end of this lab, you'll be able to:
 Before beginning this lab, ensure you have:
 - Completed Lab 3.1 (text representations)
 - Understanding of transformers and embeddings
-- Python 3.8+ installed
+- Python 3.9+ installed
 - 5GB free disk space (for model downloads)
 - Stable internet connection (models download on first use)
 
